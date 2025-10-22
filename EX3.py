@@ -1,3 +1,4 @@
+#DECLARAÇÃO E IMPRESÃO DE VARIAVEIS
 nome = "José"
 cuso = "Cibersegurança"
 faculdade = "FATEC SDPB"
